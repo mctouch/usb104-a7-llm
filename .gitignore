@@ -1,0 +1,17 @@
+# generated
+build/
+fw/model_data.h
+model/run_float
+__pycache__/
+*.pyc
+# local environment
+.venv/
+.DS_Store
+# hardware-verified local milestones (bitstreams + source copies)
+snapshots/
+# diagnostic build products
+diag/*.bit
+diag/*.fasm
+diag/*.frames
+diag/*.json
+diag/*.log
